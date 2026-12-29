@@ -28,3 +28,9 @@ include:
     cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
   - board: nice_nano_v2
     shield: sofle_right
+  - board: nice_nano//zmk
+    shield: corne_left_peripheral nice_view_adapter nice_view
+  - board: nice_nano//zmk
+    shield: corne_right nice_view_adapter nice_view
+  - board: nice_nano//zmk
+    shield: corne_dongle_pro_micro dongle_screen
