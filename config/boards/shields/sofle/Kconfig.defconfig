@@ -1,3 +1,5 @@
+if SHIELD_SOFLE_LEFT || SHIELD_SOFLE_RIGHT || SHIELD_SOFLE_DONGLE
+
 # common stuff
 config ZMK_DISPLAY
     default y
@@ -76,3 +78,5 @@ endchoice
 endif # LVGL
 
 endif # SHIELD_SOFLE_DONGLE
+
+endif # SHIELD_SOFLE_*
