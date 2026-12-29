@@ -1,0 +1,20 @@
+[submodule "modules/zmk-dongle-display"]
+	path = modules/zmk-dongle-display
+	url = https://github.com/englmaxi/zmk-dongle-display.git
+	branch = main
+[submodule "modules/zmk-nice-oled"]
+	path = modules/zmk-nice-oled
+	url = https://github.com/mctechnology17/zmk-nice-oled
+	branch = zmk-v0.4
+[submodule "modules/zmk-dongle-display-view"]
+	path = modules/zmk-dongle-display-view
+	url = https://github.com/mctechnology17/zmk-dongle-display-view
+	branch = zmk-v0.4
+[submodule "modules/zmk-oled-adapter"]
+	path = modules/zmk-oled-adapter
+	url = https://github.com/mctechnology17/zmk-oled-adapter
+	branch = zmk-v0.4
+[submodule "modules/zmk-dongle-screen"]
+	path = modules/zmk-dongle-screen
+	url = https://github.com/janpfischer/zmk-dongle-screen
+	branch = upgrade-4.1
